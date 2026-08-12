@@ -1,0 +1,10 @@
+<?php
+
+$linguagens = ["php", "JavaScript", "Python", "Java", "C++"];
+
+echo "Primeiro elemento:" . $linguagens[0] . "\n";
+echo "Ultmo elemento:" . $linguagens[4] . "\n";
+
+$linguagens[] = "TypeScript";
+
+echo "Total de elementos:" . count($linguagens) . "\n";
